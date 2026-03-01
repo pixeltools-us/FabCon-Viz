@@ -1,0 +1,47 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+packages/
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# App Store bundle
+FabConViz.bundle/
+FabConViz.bundle.zip
+
+# Local settings and developer workflow files
+.claude/
+CLAUDE.md
+PLAN.md
+push.ps1
+
+# Developer-only scripts
+*.ps1
+MORNING_NOTES.md
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Mac
+.DS_Store

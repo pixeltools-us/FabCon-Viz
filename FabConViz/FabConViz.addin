@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>FabCon Viz</Name>
+    <Assembly>FabConViz\FabConViz.dll</Assembly>
+    <FullClassName>FabConViz.App</FullClassName>
+    <ClientId>B3E1A7F2-9D4C-4E88-A156-7C2F08D3E491</ClientId>
+    <VendorId>pixeltools</VendorId>
+    <VendorDescription>pixeltools.us</VendorDescription>
+  </AddIn>
+</RevitAddIns>

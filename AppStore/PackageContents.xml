@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage
+  SchemaVersion="1.0"
+  AutodeskProduct="Revit"
+  ProductType="Application"
+  Name="FabCon Viz"
+  AppVersion="0.1.0"
+  Description="Show C1/C2/C3/C4 labels on Fabrication Parts"
+  Author="Pixeltools"
+  HelpFile=""
+  OnlineDocumentation="https://pixeltools.us"
+  ProductCode="{D4F2A891-3B7E-4C55-8A29-1E6F03B5D742}"
+  UpgradeCode="{E8A3C156-2D9F-4B71-9C38-4F7A02E6D853}"
+  Icon="./icon.ico">
+
+  <CompanyDetails Name="Pixeltools"
+    Url="https://pixeltools.us"
+    Email="support@pixeltools.us" />
+
+  <Components Description="Main components">
+    <RuntimeRequirements OS="Win64" Platform="Revit"
+      SeriesMin="R2024" SeriesMax="R2026" />
+    <ComponentEntry AppName="FabConViz2024"
+      Version="0.1.0"
+      ModuleName="./Contents/2024/FabConViz.dll"
+      AppDescription="FabCon Viz for Revit 2024"
+      LoadOnRevitStartup="Always" />
+    <ComponentEntry AppName="FabConViz2025"
+      Version="0.1.0"
+      ModuleName="./Contents/2025/FabConViz.dll"
+      AppDescription="FabCon Viz for Revit 2025"
+      LoadOnRevitStartup="Always" />
+    <ComponentEntry AppName="FabConViz2026"
+      Version="0.1.0"
+      ModuleName="./Contents/2026/FabConViz.dll"
+      AppDescription="FabCon Viz for Revit 2026"
+      LoadOnRevitStartup="Always" />
+  </Components>
+</ApplicationPackage>
